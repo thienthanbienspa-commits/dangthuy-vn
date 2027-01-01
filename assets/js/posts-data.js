@@ -65,7 +65,7 @@ window.DANGTHUY_POSTS = [
     day: 6,
     category: "hon-nhan",
     categoryLabel: "Hôn nhân",
-    title: "Cố làm vợ hoàn hảo, nhẫn nhịn đủ điều nhưng chồng càng vô tâm",
+    title: "Cố làm vợ hoàn hảo, nhẫn nhịn đủ điều nhưng chồng lại càng vô tâm",
     keyword: "chồng vô tâm phải làm sao",
     excerpt: "Càng nhẫn nhịn và làm hết mọi việc, chồng càng đứng ngoài cuộc. Ba bước gỡ vòng lặp và bài tập 5 phút tối nay để anh ấy được tham gia chăm sóc gia đình.",
     url: "co-lam-vo-hoan-hao-nhung-chong-cang-vo-tam.html",
