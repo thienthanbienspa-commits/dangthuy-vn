@@ -61,7 +61,18 @@ window.DANGTHUY_POSTS = [
     readTime: "4 phút đọc",
     date: "05/01/2027"
   },
-  { day: 6, category: "hon-nhan", categoryLabel: "Hôn nhân", title: "Cố làm vợ hoàn hảo, nhẫn nhịn đủ điều nhưng chồng lại càng vô tâm", keyword: "chồng vô tâm phải làm sao", excerpt: "Bài viết theo lịch ngày 06/01/2027 — dẫn về Cẩm Nang 7 Ngày.", url: null, published: false, date: "06/01/2027" },
+  {
+    day: 6,
+    category: "hon-nhan",
+    categoryLabel: "Hôn nhân",
+    title: "Cố làm vợ hoàn hảo, nhẫn nhịn đủ điều nhưng chồng càng vô tâm",
+    keyword: "chồng vô tâm phải làm sao",
+    excerpt: "Càng nhẫn nhịn và làm hết mọi việc, chồng càng đứng ngoài cuộc. Ba bước gỡ vòng lặp và bài tập 5 phút tối nay để anh ấy được tham gia chăm sóc gia đình.",
+    url: "co-lam-vo-hoan-hao-nhung-chong-cang-vo-tam.html",
+    published: true,
+    readTime: "6 phút đọc",
+    date: "06/01/2027"
+  },
   { day: 7, category: "con-cai", categoryLabel: "Con cái", title: "Đêm nào quát con xong cũng chảy nước mắt: cách mẹ bớt nóng giận ngay tối nay", keyword: "hay quát con rồi ân hận", excerpt: "Bài viết theo lịch ngày 07/01/2027.", url: null, published: false, date: "07/01/2027" },
   { day: 8, category: "noi-tam", categoryLabel: "Nội tâm", title: "Đi làm cả ngày, tối lo việc nhà: vì sao phụ nữ vẫn thấy mình chưa làm tròn?", keyword: "phụ nữ áp lực gia đình", excerpt: "Bài viết theo lịch ngày 08/01/2027.", url: null, published: false, date: "08/01/2027" },
   { day: 9, category: "hon-nhan", categoryLabel: "Hôn nhân", title: "Vì sao khi cãi nhau với chồng, bạn luôn cố thắng dù thắng xong lại rất buồn?", keyword: "vợ chồng hay cãi nhau", excerpt: "Bài viết theo lịch ngày 09/01/2027.", url: null, published: false, date: "09/01/2027" },
