@@ -9,8 +9,9 @@ window.DANGTHUY_POSTS = [
     keyword: "kiểm soát cơn giận với chồng",
     excerpt: "Câu nói của chồng đôi khi chỉ là giọt nước làm tràn chiếc ly áp lực vốn đã đầy từ sáng. Thử ngay bài tập 90 giây trước bậu cửa tối nay.",
     url: "chong-noi-1-cau-la-muon-bung-no.html",
+    image: "../assets/images/blog/kiem-soat-con-gian-voi-chong.webp",
     published: true,
-    readTime: "4 phút đọc",
+    readTime: "6 phút đọc",
     date: "01/01/2027"
   },
   {
@@ -21,8 +22,9 @@ window.DANGTHUY_POSTS = [
     keyword: "cô đơn trong hôn nhân",
     excerpt: "Ngồi giữa mâm cơm đầy đủ chồng con nhưng lòng lại trống rỗng? Nhận diện 5 dấu hiệu báo động đỏ và bài tập trả lại quyền chăm sóc.",
     url: "cam-giac-co-don-trong-chinh-ngoi-nha-minh.html",
+    image: "../assets/images/blog/co-don-trong-hon-nhan.webp",
     published: true,
-    readTime: "4 phút đọc",
+    readTime: "6 phút đọc",
     date: "02/01/2027"
   },
   {
@@ -33,8 +35,9 @@ window.DANGTHUY_POSTS = [
     keyword: "con bướng bỉnh không nghe lời",
     excerpt: "Nghịch lý khi lời nhắc đầy lo âu của mẹ lại biến thành áp lực trong mắt con. Áp dụng quy tắc 3 khen – 1 lắng nghe ngay bữa tối nay.",
     url: "cang-thuong-cang-nhac-con-cang-buong.html",
+    image: "../assets/images/blog/con-buong-binh-khong-nghe-loi.webp",
     published: true,
-    readTime: "4 phút đọc",
+    readTime: "6 phút đọc",
     date: "03/01/2027"
   },
   {
@@ -45,8 +48,9 @@ window.DANGTHUY_POSTS = [
     keyword: "vợ chồng lạnh nhạt ít nói",
     excerpt: "Sự im lặng kéo dài thường là cơ chế tự vệ sau quá nhiều lần giao tiếp mệt mỏi chứ không hẳn cạn tình. Cách phá băng bằng hành động nhỏ.",
     url: "vo-chong-im-lang-ca-tuan.html",
+    image: "../assets/images/blog/vo-chong-lanh-nhat-it-noi.webp",
     published: true,
-    readTime: "4 phút đọc",
+    readTime: "6 phút đọc",
     date: "04/01/2027"
   },
   {
@@ -57,8 +61,9 @@ window.DANGTHUY_POSTS = [
     keyword: "tự chủ cảm xúc gia đình",
     excerpt: "Người phụ nữ như chiếc máy điều hòa năng lượng trong nhà. Khi bạn dịu lại và vỗ về chính mình, thái độ của chồng con cũng mềm dần.",
     url: "chong-con-la-tam-guong-phan-chieu.html",
+    image: "../assets/images/blog/tu-chu-cam-xuc-gia-dinh.webp",
     published: true,
-    readTime: "4 phút đọc",
+    readTime: "6 phút đọc",
     date: "05/01/2027"
   },
   { day: 6, category: "hon-nhan", categoryLabel: "Hôn nhân", title: "Cố làm vợ hoàn hảo, nhẫn nhịn đủ điều nhưng chồng lại càng vô tâm", keyword: "chồng vô tâm phải làm sao", excerpt: "Chồng vô tâm phải làm sao dù bạn luôn cố làm vợ hoàn hảo? 3 bước gỡ vòng lặp nhẫn nhịn và bài tập 5 phút tối nay.", url: "co-lam-vo-hoan-hao-nhung-chong-cang-vo-tam.html", image: "../assets/images/blog/chong-vo-tam-phai-lam-sao.webp", readTime: "6 phút đọc", published: true, date: "06/01/2027" },
