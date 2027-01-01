@@ -1211,3 +1211,15 @@ p {
     text-align: left;
   }
 }
+
+/* Brand logo image */
+.brand-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  display: block;
+  background: #FFFFFF;
+  box-shadow: 0 2px 10px rgba(74, 31, 70, 0.12);
+}
