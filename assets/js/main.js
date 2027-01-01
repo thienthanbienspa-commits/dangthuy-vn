@@ -59,8 +59,12 @@ document.addEventListener("DOMContentLoaded", () => {
           const footerHtml = p.published
             ? `<span>${p.date} · ${p.readTime}</span><a href="${p.url}">Đọc bài →</a>`
             : `<span>Từ khóa: ${p.keyword}</span><span>Sắp đăng</span>`;
+          const thumbHtml = p.image
+            ? `<a href="${p.url}" style="display:block; margin:-1.6rem -1.6rem 1rem -1.6rem; overflow:hidden; border-radius:16px 16px 0 0;"><img src="${p.image}" alt="${p.title}" width="1200" height="630" loading="lazy" style="width:100%; aspect-ratio:1200/630; object-fit:cover; display:block;" /></a>`
+            : "";
           return `
             <article class="card post-card">
+              ${thumbHtml}
               <div>${badgeHtml}</div>
               <h3>${titleHtml}</h3>
               <p class="excerpt">${p.excerpt}</p>
